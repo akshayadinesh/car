@@ -18,7 +18,7 @@ app.get('/api/health', (_req, res) => {
 
 app.get('/api/hello', (_req, res) => {
   res.json({
-    message: 'Hello from the backend!',
+    message: 'Hello from the rear end',
     frontendPort: 5173,
     backendPort: PORT,
   })
