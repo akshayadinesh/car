@@ -61,29 +61,3 @@ h1 {
   font-size: 1.15rem;
   color: var(--accent);
 }
-
-.ports {
-  display: flex;
-  gap: 2rem;
-  margin: 0;
-}
-
-.ports div {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-}
-
-.ports dt {
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--muted);
-}
-
-.ports dd {
-  margin: 0;
-  font-family: var(--mono);
-  font-size: 1.5rem;
-  color: var(--accent);
-}

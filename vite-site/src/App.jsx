@@ -46,19 +46,7 @@ function App() {
           </p>
         )}
         {data && (
-          <>
-            <p className="message">{data.message}</p>
-            <dl className="ports">
-              <div>
-                <dt>Frontend</dt>
-                <dd>:{data.frontendPort}</dd>
-              </div>
-              <div>
-                <dt>Backend</dt>
-                <dd>:{data.backendPort}</dd>
-              </div>
-            </dl>
-          </>
+          <p className="message">{data.message}</p>
         )}
       </section>
     </main>
