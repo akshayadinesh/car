@@ -23,13 +23,13 @@ h1 {
   margin: 0;
   font-size: clamp(1.25rem, 3vw, 1.75rem);
   font-weight: 500;
-  color: var(--ink-soft);
+  color: var(--accent);
 }
 
 .lede {
   margin: 0;
   max-width: 36ch;
-  color: var(--muted);
+  color: var(--accent);
 }
 
 .lede code,
@@ -59,7 +59,7 @@ h1 {
 .message {
   margin: 0 0 1rem;
   font-size: 1.15rem;
-  color: var(--ink);
+  color: var(--accent);
 }
 
 .ports {
