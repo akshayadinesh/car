@@ -32,7 +32,7 @@ function App() {
 
   return (
     <main className="page">
-      <p className="brand">Vite Site</p>
+      <p className="brand">I'm awesome</p>
       <h1>Frontend + Backend</h1>
       <p className="lede">
         React on port <code>5173</code>, Express on port <code>3001</code>.
