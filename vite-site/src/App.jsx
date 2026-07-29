@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import heroImg from './assets/hero.jpg'
 import './App.css'
 
 function App() {
@@ -32,23 +33,26 @@ function App() {
 
   return (
     <main className="page">
-      <p className="brand">I'm awesome ❤️</p>
-      <h1>Frontend + Backend</h1>
-      <p className="lede">
-        React on port <code>5173</code>, Express on port <code>3001</code>.
-      </p>
+      <img className="hero" src={heroImg} alt="" />
+      <div className="content">
+        <p className="brand">I'm awesome ❤️</p>
+        <h1>Frontend + Backend</h1>
+        <p className="lede">
+          React on port <code>5173</code>, Express on port <code>3001</code>.
+        </p>
 
-      <section className="status" aria-live="polite">
-        {loading && <p className="muted">Talking to the backend…</p>}
-        {error && (
-          <p className="error">
-            Backend unreachable: {error}
-          </p>
-        )}
-        {data && (
-          <p className="message">{data.message}</p>
-        )}
-      </section>
+        <section className="status" aria-live="polite">
+          {loading && <p className="muted">Talking to the backend…</p>}
+          {error && (
+            <p className="error">
+              Backend unreachable: {error}
+            </p>
+          )}
+          {data && (
+            <p className="message">{data.message}</p>
+          )}
+        </section>
+      </div>
     </main>
   )
 }

@@ -15,10 +15,7 @@
   line-height: 1.5;
   font-weight: 400;
   color: var(--ink);
-  background:
-    radial-gradient(ellipse 80% 60% at 10% 20%, rgba(15, 122, 79, 0.12), transparent 55%),
-    radial-gradient(ellipse 70% 50% at 90% 80%, rgba(20, 35, 26, 0.08), transparent 50%),
-    linear-gradient(160deg, #f3f7f4 0%, #e8efe9 45%, #dce8df 100%);
+  background: #f3f7f4;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -33,6 +30,7 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  background: #f3f7f4;
 }
 
 #root {
